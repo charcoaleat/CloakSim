@@ -1,0 +1,29 @@
+Cloak Sim V2 - Maya 2026
+
+Copy the CloakSimV2 folder into:
+
+    Documents\maya\2026\scripts\CloakSimV2
+
+Copy cloak_sim_v2.py next to it:
+
+    Documents\maya\2026\scripts\cloak_sim_v2.py
+
+Run in Maya Script Editor, Python tab:
+
+    import CloakSimV2
+    CloakSimV2.run()
+
+This final build uses:
+
+    cloakSimV2Dynamic.mll
+
+Restart Maya before switching from an older Cloak Sim V2 build, especially if
+Maya has already loaded cloakSimV2Dynamic_rope.mll or another test plug-in.
+
+Quick workflow:
+
+    - Select mesh vertices, then press Run Physic.
+    - Or select curve CVs, then press Run Physic.
+    - Selecting an existing CloakSimV2 input and pressing Run Physic selects its stored points.
+
+The other machine does not need Visual Studio.
